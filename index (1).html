@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інновації Ізраїлю | Фінальний проєкт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Unbounded:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="#top" class="brand">
+                <div class="brand-dot"></div>
+                Ізраїль / Інновації
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Відкрити меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#top" class="nav-link">Головна</a></li>
+                <li><a href="#achievements" class="nav-link">Досягнення</a></li>
+                <li><a href="#contact" class="nav-link">Контакти</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero-section" id="top">
+        <div class="container">
+            <span class="hero-label">Фінальний проєкт / 2026</span>
+            <h1 class="hero-title">Видатні досягнення<br><span>та інновації Ізраїлю</span></h1>
+            
+            <div class="hero-grid">
+                <p class="hero-lead">
+                    Аналітичний огляд ключових технологічних, медичних та наукових проривів, які змінили глобальну індустрію та встановили нові світові стандарти.
+                </p>
+
+                <div class="author-block">
+                    <img src="img.jpg" alt="Ілля Зельдіс" class="author-img">
+                    <div class="author-meta">
+                        <span class="author-role">Автор проєкту</span>
+                        <h2 class="author-name">Ілля Зельдіс</h2>
+                        <ul class="author-list">
+                            <li>Запорізький ліцей "ОРТ-Алеф"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="filter-section" id="achievements">
+        <div class="container">
+            <div class="filter-nav">
+                <button class="filter-btn active" onclick="switchCategory('medicine', this)">01 / Медицина</button>
+                <button class="filter-btn" onclick="switchCategory('tech', this)">02 / Технології & IT</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="achievements-section">
+        <div class="container">
+            
+            <div id="medicine" class="tab-panel active">
+                <article class="achieve-row">
+                    <span class="achieve-num">01</span>
+                    <h3 class="achieve-title">Діагностична відеокамера-капсула</h3>
+                    <p class="achieve-desc">Мініатюрна відеокамера у формі стандартної капсули. Дозволяє безболісно й з найвищою точністю досліджувати травний тракт та виявляти онкологічні патології на ранніх стадіях.</p>
+                    <span class="achieve-tag">Діагностика</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">02</span>
+                    <h3 class="achieve-title">Онкологічний детектор за видихом</h3>
+                    <p class="achieve-desc">Розробка науковців інституту Техніон. Пристрій аналізує хімічний склад видихуваного повітря і визначає наявність, тип та точне розташування пухлини.</p>
+                    <span class="achieve-tag">Онкологія</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">03</span>
+                    <h3 class="achieve-title">Сенсорна система підтримки серця</h3>
+                    <p class="achieve-desc">Розумний імплантовуваний пристрій, який синхронізується з природною механікою серцевого м'яза за допомогою високоточних сенсорів, забезпечуючи стабільну роботу серця.</p>
+                    <span class="achieve-tag">Кардіологія</span>
+                </article>
+            </div>
+
+            <div id="tech" class="tab-panel">
+                <article class="achieve-row">
+                    <span class="achieve-num">01</span>
+                    <h3 class="achieve-title">Найменший у світі ДНК-комп'ютер</h3>
+                    <p class="achieve-desc">Створений у 2002 році в Інституті Вейцмана. Перша обчислювальна система, яка використовує молекули ДНК та ферменти замість кремнієвих напівпровідників.</p>
+                    <span class="achieve-tag">Біокомп'ютери</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">02</span>
+                    <h3 class="achieve-title">Перший у світі USB-накопичувач</h3>
+                    <p class="achieve-desc">Створення революційної флеш-пам'яті у 2000 році компанією M-Systems під керівництвом Дова Морана, що докорінно змінило принципи збереження інформації.</p>
+                    <span class="achieve-tag">Hardware</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">03</span>
+                    <h3 class="achieve-title">ICQ — Легендарний месенджер</h3>
+                    <p class="achieve-desc">Програмний продукт компанії Mirabilis (1996 р.), заснованої чотирма студентами Тель-Авівського університету, який заклав основи сучасних миттєвих повідомлень.</p>
+                    <span class="achieve-tag">Software</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">04</span>
+                    <h3 class="achieve-title">Check Point — Еталон IT-безпеки</h3>
+                    <p class="achieve-desc">Заснована у 1993 році Ґілем Шведом, компанія стала світовим лідером у розробці міжмережевих екранів (Firewall) та захищених VPN-протоколів.</p>
+                    <span class="achieve-tag">Кібербезпека</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">05</span>
+                    <h3 class="achieve-title">Mobileye — Інтелектуальний захист водіїв</h3>
+                    <p class="achieve-desc">Система комп'ютерного зору та штучного інтелекту, що здійснює моніторинг дорожньої обстановки в реальному часі для запобігання аварійним ситуаціям.</p>
+                    <span class="achieve-tag">Автономні системи</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">06</span>
+                    <h3 class="achieve-title">StoreDot — Надшвидке заряджання</h3>
+                    <p class="achieve-desc">Технологія на основі біомолекулярних сполук, що дозволяє відновити повний заряд акумулятора смартфона або електромобіля за лічені секунди.</p>
+                    <span class="achieve-tag">Енергетика</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">07</span>
+                    <h3 class="achieve-title">Trusteer — Захист фінансового сектору</h3>
+                    <p class="achieve-desc">Інноваційна платформа для боротьби з банківським шахрайством та складною кіберзлочинністю, прийнята провідними світовими банками.</p>
+                    <span class="achieve-tag">Фінтех-безпека</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">08</span>
+                    <h3 class="achieve-title">Indigo Digital Press — Цифровий офсет</h3>
+                    <p class="achieve-desc">Створення у 1993 році Бені Ландою першого у світі кольорового цифрового друкарського преса E-Print 1000, що створило індустрію HP Indigo.</p>
+                    <span class="achieve-tag">Поліграфія</span>
+                </article>
+
+                <article class="achieve-row">
+                    <span class="achieve-num">09</span>
+                    <h3 class="achieve-title">Powermat — Бездротове живлення</h3>
+                    <p class="achieve-desc">Піонерська розробка в галузі індукційної передачі електроенергії для комерційних та побутових мобільних пристроїв.</p>
+                    <span class="achieve-tag">Технології</span>
+                </article>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="contact-section" id="contact">
+        <div class="container contact-grid">
+            <h2 class="contact-title">Зв'язок з автором</h2>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <span>Локація</span>
+                    <p style="font-family: var(--font-head); font-weight: 600; font-size: 1.3rem;">Запоріжжя, Україна</p>
+                </div>
+                <div class="contact-item">
+                    <span>Електронна пошта</span>
+                    <a href="mailto:ilia.zeldis@gmail.com">ilia.zeldis@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer></footer>
+    <script src="index.js"></script>
+</body>
+</html>
